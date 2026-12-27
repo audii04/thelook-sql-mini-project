@@ -25,7 +25,7 @@ SQL (BigQuery), GitHub
 ## Struktur Project
 ```
 thelook-sql-mini-project/
-├── sql/
-├── result/
+├── SQL Queries/
+├── SQL Result/
 └── README.md
 ```
